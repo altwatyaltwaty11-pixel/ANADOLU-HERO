@@ -1,0 +1,6 @@
+{
+  "name": "Anadolu Hero",
+  "description": "Anadolu Hero (بطل الأناضول) — A fast-paced 16-bit 2D action-platformer starring Aras across 18 extended chapters spanning Anatolia, Egypt (Cairo, Giza, Luxor, Alexandria, Aswan), and the Levant (Damascus, Jerusalem, Beirut & Byblos, Petra, Crimson Sanctum).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
